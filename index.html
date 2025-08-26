@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style type="text/tailwindcss">
+        @theme {
+            --color-header: #26335D;
+            --font-masserat:"Montserrat", sans-serif;
+            --color-btn: #FF6551;
+          }
+        </style>
+</head>
+<body class="w-screen h-screen ">
+    
+    <header class="w-full h-20 flex bg-header px-50 justify-center">
+        <div class="w-full h-10  text-white flex justify-between items-center capitalize font-masserat py-10">
+            <div class=" w-70  text-right text-3xl">
+                <a href="#">Brandname</a>
+            </div>
+            <div>
+                <ul class="w-8/5 flex justify-around ">
+                    <a href="#">
+                        <li>home</li>
+                    </a>
+                    <a href="#">
+                        <li>product</li>
+                    </a>
+                    <a href="#">
+                        <li>pricing</li>
+                    </a>
+                    <a href="#">
+                        <li>contact</li>
+                    </a>
+                </ul>
+            </div>
+            <div class="w-3/19 flex justify-around">
+                <a href="#" class="">login</a>
+                <button class=" w-30 h-10 px-6 py-3 border-1 bg-btn flex items-center justify-between rounded-md border-transparent">join us
+                    <div >
+                        <ion-icon name="arrow-forward-outline" class=""> go</ion-icon>
+                    </div>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- <section class="w-full flex justify-center m-10"> -->
+        <div class=" w-80">
+            <img src="./img/enfant.svg" alt="logo enfant">
+        </div>
+        <div class="m-30 ">
+            <div></div>
+            <h1 class="text-30xl">Every Client Matters</h1>
+            <p>Problems trying to resolve the conflict between
+            the two major realms of Classical physics:
+            Newtonian mechanics</p>
+            <a href="#" class="text-red">Learn More
+                <ion-icon name="chevron-forward-outline"></ion-icon>
+            </a>
+        </div>
+    </section>
+</body>
+</html>
